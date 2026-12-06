@@ -1,0 +1,28 @@
+{
+  "name": "cube-unlink-tool",
+  "version": "0.1.0",
+  "private": true,
+  "description": "3D 解环立方体核玩工具（Level 28 / 29 复刻 + 自动通关 + 导出）",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview --host --port 4173",
+    "test:open": "node test/open.mjs dist/index.html 3",
+    "test:h5": "node test/h5-export.mjs",
+    "test:ae": "node test/ae.mjs 6 test-output/ae_sample.zip L28 ae",
+    "test:3d": "node test/ae.mjs 6 test-output/3d_sample.zip L28 3d",
+    "test:compare": "bash tools/make_compares.sh",
+    "test:all": "npm run build && npm run test:open && npm run test:h5 && npm run test:ae && npm run test:3d"
+  },
+  "dependencies": {
+    "@fontsource/fredoka": "^5.3.0",
+    "gsap": "^3.15.1",
+    "three": "^0.160.0"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.64.1",
+    "vite": "^6.3.5",
+    "vite-plugin-singlefile": "^2.3.4"
+  }
+}

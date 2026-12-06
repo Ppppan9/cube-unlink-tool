@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>3D解环立方体 · 核玩工具</title>
+  </head>
+  <body>
+    <main class="studio">
+      <section id="app" class="preview" aria-label="关卡预览">
+        <div class="preview-label"><span>关卡预览</span><b id="sizeLabel">1080×1920</b></div>
+        <div id="stageWrap">
+          <canvas id="stage" width="1080" height="1920" tabindex="0" aria-label="3D 解环立方体"></canvas>
+        </div>
+        <div id="toast" class="toast" role="status" hidden></div>
+      </section>
+      <aside id="panel" aria-labelledby="consoleTitle">
+        <header class="brand">
+          <i aria-hidden="true"></i>
+          <h1 id="consoleTitle">3D解环立方体 · 核玩工具</h1>
+          <span>核玩工具</span>
+        </header>
+        <div class="panel-head" id="panelHead">
+          <div id="tools" class="tools" aria-label="制作工具"></div>
+          <div class="status"><div><span id="levelName"></span><span id="status" aria-live="polite">就绪</span></div></div>
+        </div>
+        <div class="panel-filter">
+          <label class="search"><input id="search" type="search" placeholder="筛选参数" aria-label="筛选参数"></label>
+          <div id="foldTools" class="fold-tools"><button id="btnExpandAll" type="button">全部展开</button><button id="btnCollapseAll" type="button">全部折叠</button></div>
+        </div>
+        <div id="panelBody" aria-label="参数面板"></div>
+      </aside>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
